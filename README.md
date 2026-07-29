@@ -40,8 +40,7 @@ kineticage/
 ### 1. Backend
 
 ```bash
-cd backend
-cp .env.example .env      # edit MONGO_URI / JWT_SECRET if needed
+cd backend 
 npm install
 npm run seed               # inserts KineticAge services + generates 3-day slots
 npm run dev                 # starts API on http://localhost:5000
@@ -51,7 +50,6 @@ npm run dev                 # starts API on http://localhost:5000
 
 ```bash
 cd frontend
-cp .env.example .env      # points VITE_API_URL at the backend
 npm install
 npm run dev                 # starts app on http://localhost:5173
 ```
